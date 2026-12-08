@@ -1,0 +1,39 @@
+public class latihan {
+
+    // 1. Method Luas dan Keliling Persegi Panjang
+    public static double hitungLuas(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+
+    public static double hitungKeliling(double panjang, double lebar) {
+        return 2 * (panjang + lebar);
+    }
+
+    // 3. Method Konversi Suhu
+    public static double keFahrenheit(double c) {
+        return (c * 9.0 / 5.0) + 32;
+    }
+
+    public static double keKelvin(double c) {
+        return c + 273.15;
+    }
+
+    public static double keReamur(double c) {
+        return c * 4.0 / 5.0;
+    }
+
+    public static void main(String[] args) {
+        // Menjalankan Nomor 1
+        double p = 10, l = 5;
+        System.out.println("=== 1. PERSEGI PANJANG ===");
+        System.out.println("Luas: " + hitungLuas(p, l));
+        System.out.println("Keliling: " + hitungKeliling(p, l));
+
+        // Menjalankan Nomor 3
+        double celcius = 25;
+        System.out.println("\n=== 3. KONVERSI SUHU (" + celcius + "°C) ===");
+        System.out.println("Fahrenheit: " + keFahrenheit(celcius));
+        System.out.println("Kelvin: " + keKelvin(celcius));
+        System.out.println("Reamur: " + keReamur(celcius));
+    }
+}
